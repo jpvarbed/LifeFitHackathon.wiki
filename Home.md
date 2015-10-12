@@ -1,5 +1,7 @@
 Welcome to the LifeFitHackathon wiki!
 ![Main Icon](https://github.com/jpvarbed/LifeFitHackathon/blob/master/LifeFitApp/LifeFitApp/Assets/FitListAppIcon.png)
+
+
 Changing your lifestyle is hard. Knowing the right combination of nutrition and exercise to get the most benefit of the change is even harder. Fitness trackers can tell you your current fitness level, but they cannot tell you what to eat or the best workouts for your fitness goals.
 "FitList" is an app that works together with the data from your fitness tracker, your favorite workout partners and nutrition gurus, experts and health nuts to deliver custom exercise and nutrition guidance in one seamless, easy to use package.
 
